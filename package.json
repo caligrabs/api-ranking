@@ -1,0 +1,14 @@
+{
+  "name": "ranking-standalone",
+  "version": "1.0.0",
+  "description": "API de ranking do jogo matemático — independente, banco próprio.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js", "test": "node --test" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.7",
+    "express-rate-limit": "^7.5.0"
+  }
+}

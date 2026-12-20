@@ -1,0 +1,3 @@
+Substituí o questoesClient.js para uma pequena alteração (mudança na chamada de /questoes/${numero} por /questao/${numero}).
+
+Qualquer erro pode vir daí, usei o Gemini para alterar o código.
